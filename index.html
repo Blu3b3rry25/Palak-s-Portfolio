@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Palak Mansoori, Product Designer</title><link rel="icon" href="img/icon.png"><link rel="apple-touch-icon" href="img/icon.png"><meta name="description" content="Portfolio of Palak Mansoori, a UI/UX and product designer in Mumbai."><meta property="og:type" content="website"><meta property="og:title" content="Palak Mansoori, Product Designer"><meta property="og:description" content="Portfolio of Palak Mansoori, a UI/UX and product designer in Mumbai."><meta property="og:url" content="https://palakmansoori.netlify.app/"><meta property="og:image" content="https://palakmansoori.netlify.app/img/share.png"><meta name="twitter:card" content="summary_large_image">
+<title>Palak Mansoori, Product Designer</title><link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png"><meta name="description" content="Portfolio of Palak Mansoori, a UI/UX and product designer in Mumbai."><meta property="og:type" content="website"><meta property="og:title" content="Palak Mansoori, Product Designer"><meta property="og:description" content="Portfolio of Palak Mansoori, a UI/UX and product designer in Mumbai."><meta property="og:url" content="https://palakmansoori.netlify.app/"><meta property="og:image" content="https://palakmansoori.netlify.app/img/share.png"><meta name="twitter:card" content="summary_large_image">
 <meta name="claude:search" content="Portfolio homepage of a UI/UX and product designer with case study covers, landing pages, mobile app screens and branding. Cream page with large type, stacking colour cards and soft plush charms.">
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&family=Outfit:wght@700&family=Inter:wght@400&display=swap" rel="stylesheet">
 <style>
@@ -143,7 +143,7 @@ footer.cf{position:relative;text-align:left;padding:64px 0 0;background:#171412;
 <div class="fr"><span>© 2026 Palak Mansoori, Mumbai <span id="clock"></span></span><button type="button" class="again">Drop them again</button><a href="#top">Back to top ↑</a></div><div class="word" role="img" aria-label="Palak"><span aria-hidden="true">P</span><span aria-hidden="true">A</span><span aria-hidden="true">L</span><span aria-hidden="true">A</span><span aria-hidden="true">K</span></div><div class="stage3" aria-hidden="true"></div></footer>
 <div class="pill"><span>Have a project?</span><button class="btn chat">Let’s chat</button></div>
 <dialog id="view"><button class="btn x">Close</button><img alt=""></dialog>
-<dialog id="say"><form><div class="pal" aria-hidden="true"><img src="img/hero-heart.webp" alt=""><span class="eye" style="left:38%"><i></i></span><span class="eye" style="left:62%"><i></i></span></div>
+<dialog id="say"><form><div class="pal" aria-hidden="true"><img src="hero-heart.webp" alt=""><span class="eye" style="left:38%"><i></i></span><span class="eye" style="left:62%"><i></i></span></div>
 <h3>Say hi!</h3><p>Tell me about your role or project.</p>
 <label>Your name<input id="n" required autocomplete="name"></label><label>Your email<input id="em" type="email" required autocomplete="email"></label><label>Message<textarea id="m" rows="3" required></textarea></label>
 <input name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none"><button class="btn send">Send message</button><p class="st" role="status"></p><button type="button" class="btn x2" aria-label="Close">×</button></form></dialog>
@@ -153,7 +153,7 @@ const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],cal
 $('#projects').innerHTML=[['groc','grocliq-ai','#32289c','Five AI employees,<br>one brand memory.','A 0→1 SEO and marketing workspace where five AI specialists share what they know about your brand, and every output waits for approval.','As the sole designer, I worked with the founder and developers on 180+ screens and a design system.','UI/UX Executive'],
 ['pinpo','pinpo-ai','#ff6b1a','Design feedback that<br>points at the problem.','A desktop app I designed and built. It reads your selected Figma frame, asks Gemini for a critique and flies to each issue.','In 13 self-run tests of v1, 30 of 31 rated findings were right. The wait for the AI is still the weak spot.','UI/UX and product designer'],
 ['pehla','pehla-kadam','#ff3b33','Know what to do<br>before you apply.','Pehla Kadam is a mobile app concept that turns a vague need, like a domicile certificate, into a checklist for your case.','Seven interviews showed the real problem: people couldn’t tell which documents applied to them.','UI/UX and product designer']]
-.map(([i,u,c,t,d,q,role],n)=>`<a class="pc" style="background:${c};z-index:${3-n}" ${n==1?'href="pinpo.html"':n==2?'href="pehla.html"':n?`href="https://palakmansoori.netlify.app/#/${u}" target="_blank" rel="noopener"`:'href="grocliq.html"'}><h3>${t}</h3><em>(0${n+1})</em><p>${d}</p><div class="note"><q>${q}</q><div class="who"><b>P</b><span>Palak Mansoori<small>${role}</small></span></div></div><div class="shots">${[1,2,3].map(k=>`<img src="img/${i}-${k}.webp" alt="${i} screen ${k}" onerror="this.onerror=null;this.src='img/${i}.webp'">`).join('')}</div></a>`).join('')+'<span class="go" aria-hidden="true">View case study →</span>';
+.map(([i,u,c,t,d,q,role],n)=>`<a class="pc" style="background:${c};z-index:${3-n}" ${n==1?'href="pinpo.html"':n==2?'href="pehla.html"':n?`href="https://palakmansoori.netlify.app/#/${u}" target="_blank" rel="noopener"`:'href="grocliq.html"'}><h3>${t}</h3><em>(0${n+1})</em><p>${d}</p><div class="note"><q>${q}</q><div class="who"><b>P</b><span>Palak Mansoori<small>${role}</small></span></div></div><div class="shots">${[1,2,3].map(k=>`<img src="${i}-${k}.webp" alt="${i} screen ${k}" onerror="this.onerror=null;this.src='${i}.webp'">`).join('')}</div></a>`).join('')+'<span class="go" aria-hidden="true">View case study →</span>';
 (()=>{const d=$('#deck'),st=$('#projects'),C=$$('.pc'),go=$('.go');
 function draw(){if(calm)return;const r=d.getBoundingClientRect(),H=st.offsetHeight,t=Math.max(0,Math.min(1,-r.top/(r.height-H)))*(C.length-1);
 const F=C.map((c,i)=>{const f=Math.max(0,Math.min(1,(t-i-.15)/.8));return f*f*(3-2*f)});
@@ -180,7 +180,7 @@ b.disabled=false;b.textContent='Send message'};
 const clock=()=>$('#clock').textContent=new Date().toLocaleTimeString('en-IN',{timeZone:'Asia/Kolkata',hour:'numeric',minute:'2-digit'});clock();setInterval(clock,3e4);
 </script><script>
 (()=>{
-const I={"P": "img/hero-p.webp", "A1": "img/hero-a1.webp", "L": "img/hero-l.webp", "A2": "img/hero-a2.webp", "K": "img/hero-k.webp", "flower": "img/hero-flower.webp", "heart": "img/hero-heart.webp", "figma": "img/hero-figma.webp", "bolt": "img/hero-bolt.webp", "yarn": "img/hero-yarn.webp"};
+const I={"P": "hero-p.webp", "A1": "hero-a1.webp", "L": "hero-l.webp", "A2": "hero-a2.webp", "K": "hero-k.webp", "flower": "hero-flower.webp", "heart": "hero-heart.webp", "figma": "hero-figma.webp", "bolt": "hero-bolt.webp", "yarn": "hero-yarn.webp"};
 const s=document.querySelector('.hero'),still=matchMedia('(prefers-reduced-motion: reduce)').matches;
 // key, wide x,y, narrow x,y, size
 const D=[
@@ -298,7 +298,7 @@ const sec=document.createElement('div'),h=document.createElement('h3'),box=docum
 const web=p==='l',phone=p==='a',flat=web||phone;sec.className='kind '+p;h.textContent=name;box.className='fx';sec.append(h,box);wrap.append(sec);reveal(h);
 const items=[];
 for(let k=0;k<3;k++)for(let i=0;i<n;i++){const b=document.createElement('button'),im=new Image();b.type='button';b.setAttribute('aria-label',`${name} ${i+1}`);if(k){b.tabIndex=-1;b.setAttribute('aria-hidden','true')}
-const it={b,im,i,a:1.4,g:0,u:0,w:0};if(web)it.a=1.55;im.onload=()=>{if(!web)it.a=phone?im.naturalWidth/im.naturalHeight:Math.min(1.7,Math.max(.48,im.naturalWidth/im.naturalHeight))};im.src=`img/${p}${i}.webp`;im.alt='';b.append(im);box.append(b);items.push(it)}
+const it={b,im,i,a:1.4,g:0,u:0,w:0};if(web)it.a=1.55;im.onload=()=>{if(!web)it.a=phone?im.naturalWidth/im.naturalHeight:Math.min(1.7,Math.max(.48,im.naturalWidth/im.naturalHeight))};im.src=`${p}${i}.webp`;im.alt='';b.append(im);box.append(b);items.push(it)}
 let pos=0,vel=0,hover=false,drag=null,moved=0,last=0,sel=null,start=0;
 box.onpointerenter=e=>hover=e.pointerType==='mouse';box.onpointerleave=()=>hover=false;
 box.onpointerdown=e=>{drag={x:e.clientX};moved=0;vel=0};
